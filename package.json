@@ -1,0 +1,1 @@
+{"description":"One original line that sells ice to a penguin, written to /output/entry.txt","engines":{"node":">=22.18"},"name":"sell-ice-penguin","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
